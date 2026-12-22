@@ -14,7 +14,7 @@ setup(
     name="yamlgen",
     version=version,
     author="Razaq Kloc",
-    author_email="razaqkor@gmail.com",
+    author_email="abdrkasali@gmail.com",
     description="A package to generate yaml file. Convert Json String to Yaml",
     long_description=long_description,
     long_description_content_type="text/markdown",
